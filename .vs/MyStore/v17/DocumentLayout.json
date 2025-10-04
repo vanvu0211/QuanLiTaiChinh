@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vungu\\Downloads\\MyStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|c:\\users\\vungu\\downloads\\mystore\\mystore\\dtos\\createinvoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|solutionrelative:mystore\\dtos\\createinvoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|c:\\users\\vungu\\downloads\\mystore\\mystore\\dtos\\createinvoiceitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|solutionrelative:mystore\\dtos\\createinvoiceitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|c:\\users\\vungu\\downloads\\mystore\\mystore\\dtos\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|solutionrelative:mystore\\dtos\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|c:\\users\\vungu\\downloads\\mystore\\mystore\\dtos\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|solutionrelative:mystore\\dtos\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|c:\\users\\vungu\\downloads\\mystore\\mystore\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|solutionrelative:mystore\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|c:\\users\\vungu\\downloads\\mystore\\mystore\\dtos\\updatecategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|solutionrelative:mystore\\dtos\\updatecategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|c:\\users\\vungu\\downloads\\mystore\\mystore\\dtos\\updateproductpricedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|solutionrelative:mystore\\dtos\\updateproductpricedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|c:\\users\\vungu\\downloads\\mystore\\mystore\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|solutionrelative:mystore\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|c:\\users\\vungu\\downloads\\mystore\\mystore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|solutionrelative:mystore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|c:\\users\\vungu\\downloads\\mystore\\mystore\\controllers\\invoicescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|solutionrelative:mystore\\controllers\\invoicescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|c:\\users\\vungu\\downloads\\mystore\\mystore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|solutionrelative:mystore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|c:\\users\\vungu\\downloads\\mystore\\mystore\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30E80F-6075-436A-8CE8-DACB9C1CB65A}|MyStore\\MyStore.csproj|solutionrelative:mystore\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateCategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\CreateCategoryDto.cs",
+              "RelativeDocumentMoniker": "MyStore\\DTOs\\CreateCategoryDto.cs",
+              "ToolTip": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\CreateCategoryDto.cs",
+              "RelativeToolTip": "MyStore\\DTOs\\CreateCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:52:24.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\CreateProductDto.cs",
+              "RelativeDocumentMoniker": "MyStore\\DTOs\\CreateProductDto.cs",
+              "ToolTip": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\CreateProductDto.cs",
+              "RelativeToolTip": "MyStore\\DTOs\\CreateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:52:16.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateInvoiceItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\CreateInvoiceItemDto.cs",
+              "RelativeDocumentMoniker": "MyStore\\DTOs\\CreateInvoiceItemDto.cs",
+              "ToolTip": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\CreateInvoiceItemDto.cs",
+              "RelativeToolTip": "MyStore\\DTOs\\CreateInvoiceItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:52:06.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateInvoiceDto.cs",
+              "DocumentMoniker": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\CreateInvoiceDto.cs",
+              "RelativeDocumentMoniker": "MyStore\\DTOs\\CreateInvoiceDto.cs",
+              "ToolTip": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\CreateInvoiceDto.cs",
+              "RelativeToolTip": "MyStore\\DTOs\\CreateInvoiceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:52:05.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateCategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\UpdateCategoryDto.cs",
+              "RelativeDocumentMoniker": "MyStore\\DTOs\\UpdateCategoryDto.cs",
+              "ToolTip": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\UpdateCategoryDto.cs",
+              "RelativeToolTip": "MyStore\\DTOs\\UpdateCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:51:58.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateProductPriceDto.cs",
+              "DocumentMoniker": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\UpdateProductPriceDto.cs",
+              "RelativeDocumentMoniker": "MyStore\\DTOs\\UpdateProductPriceDto.cs",
+              "ToolTip": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\UpdateProductPriceDto.cs",
+              "RelativeToolTip": "MyStore\\DTOs\\UpdateProductPriceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:51:51.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\UpdateProductDto.cs",
+              "RelativeDocumentMoniker": "MyStore\\DTOs\\UpdateProductDto.cs",
+              "ToolTip": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\UpdateProductDto.cs",
+              "RelativeToolTip": "MyStore\\DTOs\\UpdateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:51:44.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "MyStore\\DTOs\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "MyStore\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:51:25.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "MyStore\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\Models\\Product.cs",
+              "RelativeToolTip": "MyStore\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:50:37.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MyStore\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MyStore\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:43:21.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\appsettings.json",
+              "RelativeDocumentMoniker": "MyStore\\appsettings.json",
+              "ToolTip": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\appsettings.json",
+              "RelativeToolTip": "MyStore\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAADEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-03T14:39:38.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InvoicesController .cs",
+              "DocumentMoniker": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\Controllers\\InvoicesController .cs",
+              "RelativeDocumentMoniker": "MyStore\\Controllers\\InvoicesController .cs",
+              "ToolTip": "C:\\Users\\vungu\\Downloads\\MyStore\\MyStore\\Controllers\\InvoicesController .cs",
+              "RelativeToolTip": "MyStore\\Controllers\\InvoicesController .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:36:58.537Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
